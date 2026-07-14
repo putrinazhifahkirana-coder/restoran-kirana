@@ -1,0 +1,295 @@
+/* ===============================
+   GOOGLE FONT
+=================================*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#faf8f5;
+    color:#333;
+}
+
+/* ===============================
+   NAVBAR
+=================================*/
+
+.navbar{
+    background:rgba(0,0,0,.4);
+    transition:.4s;
+    padding:15px 0;
+}
+
+.navbar.scrolled{
+    background:#8B0000;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+    color:white;
+    font-size:28px;
+    font-family:'Playfair Display',serif;
+    font-weight:bold;
+}
+
+.navbar-brand:hover{
+    color:#FFD700;
+}
+
+.nav-link{
+    color:white;
+    font-weight:500;
+    margin-left:18px;
+}
+
+.nav-link:hover{
+    color:#FFD700;
+}
+
+/* ===============================
+   HERO
+=================================*/
+
+.hero{
+    height:100vh;
+    background:url("images/hero.jpg") center/cover;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero .btn{
+    padding:15px 40px;
+    border-radius:40px;
+    font-size:18px;
+}
+
+/* ===============================
+   TITLE
+=================================*/
+
+.title{
+    font-family:'Playfair Display',serif;
+    color:#8B0000;
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+/* ===============================
+   ABOUT
+=================================*/
+
+#about img{
+    border-radius:20px;
+}
+
+#about ul{
+    margin-top:20px;
+}
+
+#about li{
+    margin-bottom:12px;
+    font-size:18px;
+}
+
+/* ===============================
+   SEARCH
+=================================*/
+
+#search{
+    width:350px;
+    margin:auto;
+    border-radius:30px;
+    padding:12px 20px;
+}
+
+/* ===============================
+   CARD MENU
+=================================*/
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.18);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+}
+
+.card h5{
+    font-weight:600;
+}
+
+.rating{
+    color:#FFD700;
+    font-size:20px;
+    margin:10px 0;
+}
+
+.btn-danger{
+    background:#8B0000;
+    border:none;
+}
+
+.btn-danger:hover{
+    background:#B22222;
+}
+
+/* ===============================
+   FORM
+=================================*/
+
+#order{
+    background:white;
+}
+
+form{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+label{
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+form .btn{
+    width:100%;
+    padding:14px;
+    border-radius:30px;
+    font-size:18px;
+}
+
+/* ===============================
+   GALLERY
+=================================*/
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+
+footer{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:40px 0;
+}
+
+footer h3{
+    font-family:'Playfair Display',serif;
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:6px;
+}
+
+/* ===============================
+   BACK TO TOP
+=================================*/
+
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#8B0000;
+    color:white;
+    font-size:22px;
+    display:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#topBtn:hover{
+    background:#B22222;
+    transform:scale(1.1);
+}
+
+/* ===============================
+   ANIMATION
+=================================*/
+
+.card,
+form,
+.title,
+.hero-content{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
